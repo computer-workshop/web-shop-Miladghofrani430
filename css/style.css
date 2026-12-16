@@ -768,3 +768,45 @@ nav a span {
         grid-template-columns: 1fr;
     }
 }
+
+/* Breadcrumb */
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    max-width: 1200px;
+    margin: 30px auto 20px;
+    padding: 0 20px;
+    color: #777;
+    font-size: 14px;
+}
+
+.breadcrumb a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.breadcrumb a:hover {
+    color: #0056b3;
+}
+
+
+/* Products Heading */
+
+.products-heading {
+    text-align: center;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.products-heading h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.products-heading p {
+    color: #777;
+    font-size: 16px;
+}
