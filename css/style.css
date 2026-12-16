@@ -847,3 +847,28 @@ nav a span {
     border-color: #007bff;
     box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
 }
+
+/* Category Filters */
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.filters button {
+    padding: 10px 20px;
+    border: 1px solid #007bff;
+    border-radius: 8px;
+    background-color: transparent;
+    color: #007bff;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filters button:hover {
+    background-color: #007bff;
+    color: #fff;
+}
