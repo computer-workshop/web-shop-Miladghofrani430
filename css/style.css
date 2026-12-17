@@ -1176,3 +1176,47 @@ main > .products-grid .product-card button {
 .product-purchase button:hover {
     background-color: var(--primary-dark);
 }
+/* Product Details - Specifications */
+
+.product-specifications {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.product-specifications h2 {
+    margin-bottom: 25px;
+    font-size: 25px;
+    color: var(--text-color);
+}
+
+.product-specifications table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+}
+
+.product-specifications th,
+.product-specifications td {
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--border-color);
+    text-align: right;
+    font-size: 15px;
+}
+
+.product-specifications th {
+    width: 30%;
+    background-color: var(--background-color);
+    font-weight: bold;
+}
+
+.product-specifications td {
+    background-color: var(--white);
+}
+
+.product-specifications tr:last-child th,
+.product-specifications tr:last-child td {
+    border-bottom: none;
+}
