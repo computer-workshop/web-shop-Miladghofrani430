@@ -1309,3 +1309,83 @@ main > .products-grid .product-card button {
 .related-product-card > a:last-child:hover {
     background-color: var(--primary-dark);
 }
+/* Product Details - Responsive Design */
+
+@media (max-width: 992px) {
+
+    .product-overview {
+        gap: 25px;
+        margin: 25px 20px;
+    }
+
+    .related-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .product-overview {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .product-image {
+        height: 300px;
+    }
+
+    .product-info h1 {
+        font-size: 23px;
+    }
+
+    .related-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .product-breadcrumb {
+        margin: 20px auto;
+        font-size: 12px;
+    }
+
+    .product-overview {
+        margin: 20px 12px;
+        padding: 15px;
+    }
+
+    .product-image {
+        height: 230px;
+    }
+
+    .product-info h1 {
+        font-size: 20px;
+    }
+
+    .product-price strong {
+        font-size: 20px;
+    }
+
+    .product-specifications {
+        padding: 0 12px;
+    }
+
+    .product-specifications th,
+    .product-specifications td {
+        padding: 12px 10px;
+        font-size: 13px;
+    }
+
+    .related-products {
+        padding: 0 12px;
+    }
+
+    .related-products-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
