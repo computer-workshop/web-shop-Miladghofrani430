@@ -1065,3 +1065,26 @@ main > .products-grid .product-card button {
     margin-top: 0;
     min-height: 40px;
 }
+/* Product Details - Breadcrumb */
+
+.product-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+    color: var(--muted-color);
+    font-size: 14px;
+}
+
+.product-breadcrumb a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color var(--transition);
+}
+
+.product-breadcrumb a:hover {
+    color: var(--primary-dark);
+}
