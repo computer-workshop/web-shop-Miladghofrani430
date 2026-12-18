@@ -6,7 +6,7 @@
 .categories h2 {
     font-size: 28px;
     margin-bottom: 35px;
-    color: var(--text-color);
+    color: #F1F1F1;
 }
 
 .categories-container {
@@ -16,12 +16,12 @@
 }
 
 .category-card {
-    background-color: var(--surface-color);
-    border: 1px solid var(--border-color);
+    background-color: #202329;
+    border: 1px solid #343840;
     border-radius: 12px;
     padding: 20px;
     text-decoration: none;
-    color: var(--text-color);
+    color: #F1F1F1;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -72,7 +72,7 @@
     justify-content: space-between;
     gap: 40px;
     padding: 70px 8%;
-    background-color: var(--surface-dark);
+    background-color: #181A1F;
 }
 
 .hero img {
@@ -84,19 +84,19 @@
 .hero h1 {
     font-size: 32px;
     line-height: 1.8;
-    color: var(--text-color);
+    color: #F1F1F1;
 }
 
 .hero p {
     font-size: 16px;
     line-height: 2;
-    color: var(--muted-color);
+    color: #A5A8AF;
     margin: 20px 0;
 }
 
 .hero a {
     display: inline-block;
-    background-color: var(--primary-color);
+    background-color: #FF7900;
     color: white;
     padding: 12px 25px;
     border-radius: 8px;
@@ -105,7 +105,7 @@
 }
 
 .hero a:hover {
-    background-color: var(--primary-dark);
+    background-color: #E66A00;
 }
 @media (max-width: 768px) {
     .hero {
@@ -124,9 +124,9 @@
 }
 
 header {
-    background-color: var(--surface-dark);
+    background-color: #181A1F;
     padding: 18px 8%;
-    border-bottom: 1px solid var(--border-color);
+    border-bottom: 1px solid #343840;
 }
 
 
@@ -140,13 +140,13 @@ nav {
 
 nav a {
     text-decoration: none;
-    color: var(--text-color);
+    color: #F1F1F1;
     font-size: 15px;
     transition: color 0.3s ease;
 }
 
 nav a:hover {
-    color: var(--primary-color);
+    color: #FF7900;
 }
 
 nav a span {
@@ -157,7 +157,7 @@ nav a span {
     height: 22px;
     padding: 0 5px;
     margin-right: 5px;
-    background-color: var(--primary-color);
+    background-color: #FF7900;
     color: white;
     border-radius: 50%;
     font-size: 12px;
@@ -190,8 +190,8 @@ nav a span {
 body {
     font-family: Arial, sans-serif;
     direction: rtl;
-    background-color: var(--background-color);
-    color: var(--text-color);
+    background-color: #181A1F;
+    color: #F1F1F1;
 }
 
 img {
@@ -211,7 +211,7 @@ img {
 }
 
 .category-card {
-    border: 1px solid var(--border-color);
+    border: 1px solid #343840;
     border-radius: 12px;
     padding: 20px;
     transition: 0.3s ease;
@@ -501,7 +501,7 @@ nav a span {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: var(--surface-dark);
+    background-color: var(--surface-color);
     border: 1px solid var(--border-color);
     border-radius: var(--border-radius);
     padding: 22px;
