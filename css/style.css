@@ -1841,3 +1841,102 @@ main > .products-grid .product-card button {
     }
 
 }
+
+/* Orders - Main Section */
+
+.orders-section {
+    max-width: 1200px;
+    margin: 40px auto 60px;
+    padding: 0 20px;
+}
+
+.orders-section h1 {
+    margin-bottom: 30px;
+    color: var(--text-color);
+    font-size: 26px;
+}
+
+
+/* Orders - Table Container */
+
+.orders-table-container {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    background-color: var(--white);
+}
+
+
+/* Orders - Table */
+
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.orders-table th,
+.orders-table td {
+    padding: 18px 15px;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-color);
+}
+
+.orders-table th {
+    background-color: var(--background-color);
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.orders-table td {
+    font-size: 14px;
+    line-height: 2;
+}
+
+.orders-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.orders-table tbody tr:hover {
+    background-color: var(--background-color);
+}
+
+
+/* Orders - Empty State */
+
+#orders-empty {
+    display: none;
+    margin-top: 30px;
+    padding: 40px 20px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    background-color: var(--white);
+    text-align: center;
+}
+
+#orders-empty h2 {
+    margin-bottom: 15px;
+    color: var(--text-color);
+    font-size: 22px;
+}
+
+#orders-empty p {
+    margin-bottom: 20px;
+    color: var(--muted-color);
+    font-size: 14px;
+}
+
+#orders-empty a {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 8px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-decoration: none;
+    transition: background-color var(--transition);
+}
+
+#orders-empty a:hover {
+    background-color: var(--primary-dark);
+}
