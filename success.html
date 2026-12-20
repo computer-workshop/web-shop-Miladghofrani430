@@ -8,19 +8,33 @@
     <link rel="icon" href="./images/logo.jpg">
 </head>
 <body>
+<header>
+    <div class="header-container">
 
-    <header>
-        <nav>
-            <a href="index.html">AiDEN PC</a>
+        <a href="index.html" class="site-logo">AiDEN PC</a>
+
+        <button id="menu-toggle"
+                type="button"
+                aria-label="باز کردن منو"
+                aria-expanded="false"
+                aria-controls="main-nav">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="main-nav" class="main-nav">
             <a href="index.html">خانه</a>
             <a href="products.html">محصولات</a>
-            <a href="cart.html">سبد خرید
-                <span>2</span>
+            <a href="cart.html">
+                سبد خرید
+                <span>0</span>
             </a>
             <a href="orders.html">سفارش‌های من</a>
         </nav>
-    </header>
 
+    </div>
+</header>
     <main>
 
         <section class="success-section">
@@ -78,6 +92,6 @@
             <a href="https://github.com/Miladghofrani430" target="_blank">GitHub page</a>
         </div>
     </footer>
-
+<script src="js/menu.js"></script>
 </body>
 </html>
