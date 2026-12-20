@@ -28,7 +28,7 @@
             <a href="products.html">محصولات</a>
             <a href="cart.html">
                 سبد خرید
-                <span>0</span>
+                <span id="cart-count">0</span>
             </a>
             <a href="orders.html">سفارش‌های من</a>
         </nav>
@@ -71,7 +71,11 @@
 
         <section class="products-grid">
 
-            <article class="product-card" data-id="1" data-category="gpu">
+            <article class="product-card"
+                     data-id="1"
+                     data-category="gpu"
+                     data-name="ASUS Dual RX 9060 XT 16GB"
+                     data-price="250000000">
                 <a href="product.html">
                     <img src="./images/gpu.png" alt="کارت گرافیک ASUS Dual RX 9060 XT 16GB">
                 </a>
@@ -83,7 +87,11 @@
                 <button type="button">افزودن به سبد</button>
             </article>
 
-            <article class="product-card" data-id="2" data-category="gpu">
+            <article class="product-card"
+                     data-id="2"
+                     data-category="gpu"
+                     data-name="Sapphire Pulse RX 7600 8GB"
+                     data-price="160000000">
                 <a href="product.html">
                     <img src="./images/gpu-supphire.png" alt="کارت گرافیک Sapphire RX 7600">
                 </a>
@@ -95,7 +103,11 @@
                 <button type="button">افزودن به سبد</button>
             </article>
 
-            <article class="product-card" data-id="3" data-category="cpu">
+            <article class="product-card"
+                     data-id="3"
+                     data-category="cpu"
+                     data-name="AMD Ryzen 5 7500X3D"
+                     data-price="56000000">
                 <a href="product.html">
                     <img src="./images/cpu.png" alt="پردازنده AMD Ryzen 5 7500X3D">
                 </a>
@@ -107,7 +119,11 @@
                 <button type="button">افزودن به سبد</button>
             </article>
 
-            <article class="product-card" data-id="4" data-category="cpu">
+            <article class="product-card"
+                     data-id="4"
+                     data-category="cpu"
+                     data-name="Intel Core i5-12400F"
+                     data-price="37000000">
                 <a href="product.html">
                     <img src="./images/cpu-intel.png" alt="پردازنده Intel Core i5 12400F">
                 </a>
@@ -119,7 +135,11 @@
                 <button type="button">افزودن به سبد</button>
             </article>
 
-            <article class="product-card" data-id="5" data-category="motherboard">
+            <article class="product-card"
+                     data-id="5"
+                     data-category="motherboard"
+                     data-name="ASUS PRIME B850M-K"
+                     data-price="39000000">
                 <a href="product.html">
                     <img src="./images/mainbord.png" alt="مادربرد ASUS PRIME B550M-K">
                 </a>
@@ -131,7 +151,11 @@
                 <button type="button">افزودن به سبد</button>
             </article>
 
-            <article class="product-card" data-id="6" data-category="motherboard">
+            <article class="product-card"
+                     data-id="6"
+                     data-category="motherboard"
+                     data-name="MSI PRO B760M-E DDR4"
+                     data-price="28500000">
                 <a href="product.html">
                     <img src="./images/mainbord-b760m-e.png" alt="مادربرد MSI PRO B760M-E">
                 </a>
@@ -143,7 +167,11 @@
                 <button type="button">افزودن به سبد</button>
             </article>
 
-            <article class="product-card" data-id="7" data-category="ram">
+            <article class="product-card"
+                     data-id="7"
+                     data-category="ram"
+                     data-name="Kingston Fury Beast 16GB DDR5 CL38 6000Mhz"
+                     data-price="96000000">
                 <a href="product.html">
                     <img src="./images/ram-kingston.png" alt="حافظه رم Kingston Fury Beast 16GB DDR5">
                 </a>
@@ -155,7 +183,11 @@
                 <button type="button">افزودن به سبد</button>
             </article>
 
-            <article class="product-card" data-id="8" data-category="ram">
+            <article class="product-card"
+                     data-id="8"
+                     data-category="ram"
+                     data-name="Corsair Vengeance LPX 16GB DDR5 CL40 5600Mhz"
+                     data-price="84000000">
                 <a href="product.html">
                     <img src="./images/ram.png" alt="حافظه رم Corsair Vengeance">
                 </a>
@@ -193,11 +225,14 @@
 
         <div class="footer-bottom">
             <p>© تمامی حقوق متعلق به AiDEN PC است.</p>
-             <p>میلاد غفرانی</p>
+            <p>میلاد غفرانی</p>
             <p>شماره دانشجویی: 405521495</p>
             <a href="https://github.com/Miladghofrani430" target="_blank">GitHub page</a>
         </div>
     </footer>
 <script src="js/menu.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/products.js"></script>
+</body>
 </body>
 </html>
