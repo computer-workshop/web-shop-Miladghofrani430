@@ -8,6 +8,7 @@
     <link rel="icon" href="./images/logo.jpg">
 </head>
 <body>
+
 <header>
     <div class="header-container">
 
@@ -35,163 +36,169 @@
 
     </div>
 </header>
-    <main>
 
-        <section class="payment-breadcrumb">
+<main>
+
+    <section class="payment-breadcrumb">
+        <a href="index.html">خانه</a>
+        <span>/</span>
+        <a href="cart.html">سبد خرید</a>
+        <span>/</span>
+        <span>فرم پرداخت</span>
+    </section>
+
+    <section class="payment-section">
+
+        <h1>اطلاعات سفارش و ارسال</h1>
+
+        <form id="payment-form" class="payment-form">
+
+            <div class="form-group">
+
+                <label for="customer-name">نام و نام خانوادگی</label>
+
+                <input
+                    type="text"
+                    id="customer-name"
+                    name="customer-name"
+                    required
+                >
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="customer-phone">شماره تلفن</label>
+
+                <input
+                    type="tel"
+                    id="customer-phone"
+                    name="customer-phone"
+                    required
+                >
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="province">استان</label>
+
+                <select id="province" name="province" required>
+
+                    <option value="">انتخاب استان</option>
+                    <option value="tehran">تهران</option>
+                    <option value="alborz">البرز</option>
+                    <option value="isfahan">اصفهان</option>
+                    <option value="fars">فارس</option>
+                    <option value="razavi-khorasan">خراسان رضوی</option>
+                    <option value="east-azerbaijan">آذربایجان شرقی</option>
+                    <option value="mazandaran">مازندران</option>
+                    <option value="gilan">گیلان</option>
+
+                </select>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="address">نشانی کامل</label>
+
+                <textarea
+                    id="address"
+                    name="address"
+                    rows="4"
+                    required
+                ></textarea>
+
+            </div>
+
+            <div class="form-group">
+
+                <label for="postal-code">کد پستی</label>
+
+                <input
+                    type="text"
+                    id="postal-code"
+                    name="postal-code"
+                    minlength="10"
+                    maxlength="10"
+                    required
+                >
+
+            </div>
+
+            <div class="form-group">
+
+                <label>روش ارسال</label>
+
+                <div class="shipping-options">
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="shipping"
+                            value="standard"
+                            required
+                        >
+                        ارسال عادی
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="shipping"
+                            value="express"
+                        >
+                        ارسال سریع
+                    </label>
+
+                </div>
+
+            </div>
+
+            <button type="submit" class="payment-submit">
+                ثبت سفارش
+            </button>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h2>AiDEN PC</h2>
+            <p>
+                مرجع خرید و بررسی قطعات کامپیوتر
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>دسترسی سریع</h3>
             <a href="index.html">خانه</a>
-            <span>/</span>
+            <a href="products.html">محصولات</a>
             <a href="cart.html">سبد خرید</a>
-            <span>/</span>
-            <span>فرم پرداخت</span>
-        </section>
-
-        <section class="payment-section">
-
-            <h1>اطلاعات سفارش و ارسال</h1>
-
-            <form action="success.html" method="get" class="payment-form">
-
-                <div class="form-group">
-
-                    <label for="customer-name">نام و نام خانوادگی</label>
-
-                    <input
-                        type="text"
-                        id="customer-name"
-                        name="customer-name"
-                        required
-                    >
-
-                </div>
-
-                <div class="form-group">
-
-                    <label for="customer-phone">شماره تلفن</label>
-
-                    <input
-                        type="tel"
-                        id="customer-phone"
-                        name="customer-phone"
-                        required
-                    >
-
-                </div>
-
-                <div class="form-group">
-
-                    <label for="province">استان</label>
-
-                    <select id="province" name="province" required>
-
-                        <option value="">انتخاب استان</option>
-                        <option value="tehran">تهران</option>
-                        <option value="alborz">البرز</option>
-                        <option value="isfahan">اصفهان</option>
-                        <option value="fars">فارس</option>
-                        <option value="razavi-khorasan">خراسان رضوی</option>
-                        <option value="east-azerbaijan">آذربایجان شرقی</option>
-                        <option value="mazandaran">مازندران</option>
-                        <option value="gilan">گیلان</option>
-
-                    </select>
-
-                </div>
-
-                <div class="form-group">
-
-                    <label for="address">نشانی کامل</label>
-
-                    <textarea
-                        id="address"
-                        name="address"
-                        rows="4"
-                        required
-                    ></textarea>
-
-                </div>
-
-                <div class="form-group">
-
-                    <label for="postal-code">کد پستی</label>
-
-                    <input
-                        type="text"
-                        id="postal-code"
-                        name="postal-code"
-                        minlength="10"
-                        maxlength="10"
-                        required
-                    >
-
-                </div>
-
-                <div class="form-group">
-
-                    <label>روش ارسال</label>
-
-                    <div class="shipping-options">
-
-                        <label>
-                            <input
-                                type="radio"
-                                name="shipping"
-                                value="standard"
-                                required
-                            >
-                            ارسال عادی
-                        </label>
-
-                        <label>
-                            <input
-                                type="radio"
-                                name="shipping"
-                                value="express"
-                            >
-                            ارسال سریع
-                        </label>
-
-                    </div>
-
-                </div>
-
-                <button type="submit" class="payment-submit">
-                    ثبت سفارش
-                </button>
-
-            </form>
-
-        </section>
-
-    </main>
-
-    <footer class="site-footer">
-        <div class="footer-content">
-
-            <div class="footer-brand">
-                <h2>AiDEN PC</h2>
-                <p>
-                    مرجع خرید و بررسی قطعات کامپیوتر
-                </p>
-            </div>
-
-            <div class="footer-links">
-                <h3>دسترسی سریع</h3>
-                <a href="index.html">خانه</a>
-                <a href="products.html">محصولات</a>
-                <a href="cart.html">سبد خرید</a>
-                <a href="orders.html">سفارش‌های من</a>
-            </div>
-
+            <a href="orders.html">سفارش‌های من</a>
         </div>
 
-        <div class="footer-bottom">
-            <p>© تمامی حقوق متعلق به AiDEN PC است.</p>
-            <p>میلاد غفرانی</p>
-            <p>شماره دانشجویی: 405521495</p>
-            <a href="https://github.com/Miladghofrani430" target="_blank">GitHub page</a>
-        </div>
-    </footer>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© تمامی حقوق متعلق به AiDEN PC است.</p>
+        <p>میلاد غفرانی</p>
+        <p>شماره دانشجویی: 405521495</p>
+        <a href="https://github.com/Miladghofrani430" target="_blank">GitHub page</a>
+    </div>
+
+</footer>
+
 <script src="js/menu.js"></script>
 <script src="js/storage.js"></script>
+<script src="js/payment.js"></script>
+
 </body>
 </html>
