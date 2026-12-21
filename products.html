@@ -8,6 +8,7 @@
     <link rel="icon" href="./images/logo.jpg">
 </head>
 <body>
+
 <header>
     <div class="header-container">
 
@@ -36,203 +37,209 @@
     </div>
 </header>
 
-    <main>
-        <section class="breadcrumb">
+<main>
+
+    <section class="breadcrumb">
+        <a href="index.html">خانه</a>
+        <span>/</span>
+        <span>محصولات</span>
+    </section>
+
+    <section class="products-heading">
+        <h1>همه محصولات</h1>
+        <p>محصولات فروشگاه AiDEN PC را مشاهده کنید.</p>
+    </section>
+
+    <section class="products-toolbar">
+
+        <div class="search-box">
+            <label for="search">جست‌وجوی محصولات</label>
+            <input
+                type="search"
+                id="search"
+                placeholder="نام محصول موردنظر را وارد کنید..."
+            >
+        </div>
+
+        <div class="filters">
+            <button type="button" data-category="all">همه</button>
+            <button type="button" data-category="gpu">کارت گرافیک</button>
+            <button type="button" data-category="cpu">پردازنده</button>
+            <button type="button" data-category="motherboard">مادربرد</button>
+            <button type="button" data-category="ram">رم</button>
+        </div>
+
+    </section>
+
+    <section class="products-grid">
+
+        <article class="product-card"
+                 data-id="1"
+                 data-category="gpu"
+                 data-name="ASUS Dual RX 9060 XT 16GB"
+                 data-price="250000000">
+            <a href="product.html">
+                <img src="./images/gpu.png" alt="کارت گرافیک ASUS Dual RX 9060 XT 16GB">
+            </a>
+            <h2>
+                <a href="product.html">ASUS Dual RX 9060 XT 16GB</a>
+            </h2>
+            <p>کارت گرافیک مناسب بازی و پردازش‌های گرافیکی</p>
+            <strong>250.000.000 تومان</strong>
+            <button type="button">افزودن به سبد</button>
+        </article>
+
+        <article class="product-card"
+                 data-id="2"
+                 data-category="gpu"
+                 data-name="Sapphire Pulse RX 7600 8GB"
+                 data-price="160000000">
+            <a href="product.html">
+                <img src="./images/gpu-supphire.png" alt="کارت گرافیک Sapphire RX 7600">
+            </a>
+            <h2>
+                <a href="product.html">Sapphire Pulse RX 7600 8GB</a>
+            </h2>
+            <p>کارت گرافیک برای اجرای بازی‌های روز</p>
+            <strong>160.000.000 تومان</strong>
+            <button type="button">افزودن به سبد</button>
+        </article>
+
+        <article class="product-card"
+                 data-id="3"
+                 data-category="cpu"
+                 data-name="AMD Ryzen 5 7500X3D"
+                 data-price="56000000">
+            <a href="product.html">
+                <img src="./images/cpu.png" alt="پردازنده AMD Ryzen 5 7500X3D">
+            </a>
+            <h2>
+                <a href="product.html">AMD Ryzen 5 7500X3D</a>
+            </h2>
+            <p>پردازنده مناسب بازی و استفاده روزمره</p>
+            <strong>56.000.000 تومان</strong>
+            <button type="button">افزودن به سبد</button>
+        </article>
+
+        <article class="product-card"
+                 data-id="4"
+                 data-category="cpu"
+                 data-name="Intel Core i5-12400F"
+                 data-price="37000000">
+            <a href="product.html">
+                <img src="./images/cpu-intel.png" alt="پردازنده Intel Core i5 12400F">
+            </a>
+            <h2>
+                <a href="product.html">Intel Core i5-12400F</a>
+            </h2>
+            <p>پردازنده مناسب سیستم‌های گیمینگ و کاری</p>
+            <strong>37.000.000 تومان</strong>
+            <button type="button">افزودن به سبد</button>
+        </article>
+
+        <article class="product-card"
+                 data-id="5"
+                 data-category="motherboard"
+                 data-name="ASUS PRIME B850M-K"
+                 data-price="39000000">
+            <a href="product.html">
+                <img src="./images/mainbord.png" alt="مادربرد ASUS PRIME B850M-K">
+            </a>
+            <h2>
+                <a href="product.html">ASUS PRIME B850M-K</a>
+            </h2>
+            <p>مادربرد مناسب پردازنده‌های AMD</p>
+            <strong>39.000.000 تومان</strong>
+            <button type="button">افزودن به سبد</button>
+        </article>
+
+        <article class="product-card"
+                 data-id="6"
+                 data-category="motherboard"
+                 data-name="MSI PRO B760M-E DDR4"
+                 data-price="28500000">
+            <a href="product.html">
+                <img src="./images/mainbord-b760m-e.png" alt="مادربرد MSI PRO B760M-E">
+            </a>
+            <h2>
+                <a href="product.html">MSI PRO B760M-E DDR4</a>
+            </h2>
+            <p>مادربرد مناسب پردازنده‌های نسل دوازدهم و سیزدهم اینتل</p>
+            <strong>28.500.000 تومان</strong>
+            <button type="button">افزودن به سبد</button>
+        </article>
+
+        <article class="product-card"
+                 data-id="7"
+                 data-category="ram"
+                 data-name="Kingston Fury Beast 16GB DDR5 CL38 6000Mhz"
+                 data-price="96000000">
+            <a href="product.html">
+                <img src="./images/ram-kingston.png" alt="حافظه رم Kingston Fury Beast 16GB DDR5">
+            </a>
+            <h2>
+                <a href="product.html">Kingston Fury Beast 16GB DDR5 CL38 6000Mhz</a>
+            </h2>
+            <p>حافظه رم مناسب اجرای برنامه‌ها و بازی‌ها</p>
+            <strong>96.000.000 تومان</strong>
+            <button type="button">افزودن به سبد</button>
+        </article>
+
+        <article class="product-card"
+                 data-id="8"
+                 data-category="ram"
+                 data-name="Corsair Vengeance LPX 16GB DDR5 CL40 5600Mhz"
+                 data-price="84000000">
+            <a href="product.html">
+                <img src="./images/ram.png" alt="حافظه رم Corsair Vengeance">
+            </a>
+            <h2>
+                <a href="product.html">Corsair Vengeance LPX 16GB DDR5 CL40 5600Mhz</a>
+            </h2>
+            <p>حافظه رم برای استفاده در سیستم‌های دسکتاپ</p>
+            <strong>84.000.000 تومان</strong>
+            <button type="button">افزودن به سبد</button>
+        </article>
+
+    </section>
+
+    <p id="no-results" style="display: none;">
+        محصولی مطابق با جست‌وجوی شما پیدا نشد.
+    </p>
+
+</main>
+
+<footer class="site-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h2>AiDEN PC</h2>
+            <p>مرجع خرید و بررسی قطعات کامپیوتر</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>دسترسی سریع</h3>
             <a href="index.html">خانه</a>
-            <span>/</span>
-            <span>محصولات</span>
-        </section>
-
-        <section class="products-heading">
-            <h1>همه محصولات</h1>
-            <p>محصولات فروشگاه AiDEN PC را مشاهده کنید.</p>
-        </section>
-
-        <section class="products-toolbar">
-
-            <div class="search-box">
-                <label for="search">جست‌وجوی محصولات</label>
-                <input
-                    type="search"
-                    id="search"
-                    placeholder="نام محصول موردنظر را وارد کنید..."
-                >
-            </div>
-
-            <div class="filters">
-                <button type="button" data-category="all">همه</button>
-                <button type="button" data-category="gpu">کارت گرافیک</button>
-                <button type="button" data-category="cpu">پردازنده</button>
-                <button type="button" data-category="motherboard">مادربرد</button>
-                <button type="button" data-category="ram">رم</button>
-            </div>
-
-        </section>
-
-        <section class="products-grid">
-
-            <article class="product-card"
-                     data-id="1"
-                     data-category="gpu"
-                     data-name="ASUS Dual RX 9060 XT 16GB"
-                     data-price="250000000">
-                <a href="product.html">
-                    <img src="./images/gpu.png" alt="کارت گرافیک ASUS Dual RX 9060 XT 16GB">
-                </a>
-                <h2>
-                    <a href="product.html">ASUS Dual RX 9060 XT 16GB</a>
-                </h2>
-                <p>کارت گرافیک مناسب بازی و پردازش‌های گرافیکی</p>
-                <strong>250.000.000 تومان</strong>
-                <button type="button">افزودن به سبد</button>
-            </article>
-
-            <article class="product-card"
-                     data-id="2"
-                     data-category="gpu"
-                     data-name="Sapphire Pulse RX 7600 8GB"
-                     data-price="160000000">
-                <a href="product.html">
-                    <img src="./images/gpu-supphire.png" alt="کارت گرافیک Sapphire RX 7600">
-                </a>
-                <h2>
-                    <a href="product.html">Sapphire Pulse RX 7600 8GB</a>
-                </h2>
-                <p>کارت گرافیک برای اجرای بازی‌های روز</p>
-                <strong>160.000.000 تومان</strong>
-                <button type="button">افزودن به سبد</button>
-            </article>
-
-            <article class="product-card"
-                     data-id="3"
-                     data-category="cpu"
-                     data-name="AMD Ryzen 5 7500X3D"
-                     data-price="56000000">
-                <a href="product.html">
-                    <img src="./images/cpu.png" alt="پردازنده AMD Ryzen 5 7500X3D">
-                </a>
-                <h2>
-                    <a href="product.html">AMD Ryzen 5 7500X3D</a>
-                </h2>
-                <p>پردازنده مناسب بازی و استفاده روزمره</p>
-                <strong>56.000.000 تومان</strong>
-                <button type="button">افزودن به سبد</button>
-            </article>
-
-            <article class="product-card"
-                     data-id="4"
-                     data-category="cpu"
-                     data-name="Intel Core i5-12400F"
-                     data-price="37000000">
-                <a href="product.html">
-                    <img src="./images/cpu-intel.png" alt="پردازنده Intel Core i5 12400F">
-                </a>
-                <h2>
-                    <a href="product.html">Intel Core i5-12400F</a>
-                </h2>
-                <p>پردازنده مناسب سیستم‌های گیمینگ و کاری</p>
-                <strong>37.000.000 تومان</strong>
-                <button type="button">افزودن به سبد</button>
-            </article>
-
-            <article class="product-card"
-                     data-id="5"
-                     data-category="motherboard"
-                     data-name="ASUS PRIME B850M-K"
-                     data-price="39000000">
-                <a href="product.html">
-                    <img src="./images/mainbord.png" alt="مادربرد ASUS PRIME B550M-K">
-                </a>
-                <h2>
-                    <a href="product.html">ASUS PRIME B850M-K</a>
-                </h2>
-                <p>مادربرد مناسب پردازنده‌های AMD</p>
-                <strong>39.000.000 تومان</strong>
-                <button type="button">افزودن به سبد</button>
-            </article>
-
-            <article class="product-card"
-                     data-id="6"
-                     data-category="motherboard"
-                     data-name="MSI PRO B760M-E DDR4"
-                     data-price="28500000">
-                <a href="product.html">
-                    <img src="./images/mainbord-b760m-e.png" alt="مادربرد MSI PRO B760M-E">
-                </a>
-                <h2>
-                    <a href="product.html">MSI PRO B760M-E DDR4</a>
-                </h2>
-                <p>مادربرد مناسب پردازنده‌های نسل دوازدهم و سیزدهم اینتل</p>
-                <strong>28.500.000 تومان</strong>
-                <button type="button">افزودن به سبد</button>
-            </article>
-
-            <article class="product-card"
-                     data-id="7"
-                     data-category="ram"
-                     data-name="Kingston Fury Beast 16GB DDR5 CL38 6000Mhz"
-                     data-price="96000000">
-                <a href="product.html">
-                    <img src="./images/ram-kingston.png" alt="حافظه رم Kingston Fury Beast 16GB DDR5">
-                </a>
-                <h2>
-                    <a href="product.html">Kingston Fury Beast 16GB DDR5 CL38 6000Mhz</a>
-                </h2>
-                <p>حافظه رم مناسب اجرای برنامه‌ها و بازی‌ها</p>
-                <strong>96.000.000 تومان</strong>
-                <button type="button">افزودن به سبد</button>
-            </article>
-
-            <article class="product-card"
-                     data-id="8"
-                     data-category="ram"
-                     data-name="Corsair Vengeance LPX 16GB DDR5 CL40 5600Mhz"
-                     data-price="84000000">
-                <a href="product.html">
-                    <img src="./images/ram.png" alt="حافظه رم Corsair Vengeance">
-                </a>
-                <h2>
-                    <a href="product.html">Corsair Vengeance LPX 16GB DDR5 CL40 5600Mhz</a>
-                </h2>
-                <p>حافظه رم برای استفاده در سیستم‌های دسکتاپ</p>
-                <strong>84.000.000 تومان</strong>
-                <button type="button">افزودن به سبد</button>
-            </article>
-
-        </section>
-
-    </main>
-
-    <footer class="site-footer">
-        <div class="footer-content">
-
-            <div class="footer-brand">
-                <h2>AiDEN PC</h2>
-                <p>
-                    مرجع خرید و بررسی قطعات کامپیوتر
-                </p>
-            </div>
-
-            <div class="footer-links">
-                <h3>دسترسی سریع</h3>
-                <a href="index.html">خانه</a>
-                <a href="products.html">محصولات</a>
-                <a href="cart.html">سبد خرید</a>
-                <a href="orders.html">سفارش‌های من</a>
-            </div>
-
+            <a href="products.html">محصولات</a>
+            <a href="cart.html">سبد خرید</a>
+            <a href="orders.html">سفارش‌های من</a>
         </div>
 
-        <div class="footer-bottom">
-            <p>© تمامی حقوق متعلق به AiDEN PC است.</p>
-            <p>میلاد غفرانی</p>
-            <p>شماره دانشجویی: 405521495</p>
-            <a href="https://github.com/Miladghofrani430" target="_blank">GitHub page</a>
-        </div>
-    </footer>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© تمامی حقوق متعلق به AiDEN PC است.</p>
+        <p>میلاد غفرانی</p>
+        <p>شماره دانشجویی: 405521495</p>
+        <a href="https://github.com/Miladghofrani430" target="_blank">GitHub page</a>
+    </div>
+
+</footer>
+
 <script src="js/menu.js"></script>
 <script src="js/storage.js"></script>
 <script src="js/products.js"></script>
-</body>
+
 </body>
 </html>
